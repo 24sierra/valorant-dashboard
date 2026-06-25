@@ -1,0 +1,51 @@
+[
+  {
+    "patch": "13.00",
+    "date": "2026-06-23",
+    "title": "Act 4 starts now.",
+    "changes": [
+      {"agent": "Cypher",   "type": "buff",   "ability": "Trapwire",        "change": "Windup reduced 0.9s -> 0.7s"},
+      {"agent": "Killjoy",  "type": "buff",   "ability": "Turret",          "change": "Rate of fire increased 50%"},
+      {"agent": "Killjoy",  "type": "buff",   "ability": "Nanoswarm",       "change": "Duration increased 4s -> 5s"},
+      {"agent": "Killjoy",  "type": "buff",   "ability": "Alarmbot",        "change": "Movement speed increased 50%"},
+      {"agent": "Veto",     "type": "buff",   "ability": "Interceptor",     "change": "Reclaim cooldown 30s -> 20s"},
+      {"agent": "Veto",     "type": "buff",   "ability": "Crosscut",        "change": "Usable area 24m -> 30m, arm time 1.5s -> 0.75s"},
+      {"agent": "Sage",     "type": "buff",   "ability": "Healing Orb",     "change": "Self heal-over-time 50 -> 100"},
+      {"agent": "Deadlock", "type": "buff",   "ability": "GravNet",         "change": "Cooldown reduced 60s -> 50s"},
+      {"agent": "Sova",     "type": "buff",   "ability": "Signature",       "change": "Cooldown reduced 60s -> 50s"},
+      {"agent": "Fade",     "type": "buff",   "ability": "Signature",       "change": "Cooldown reduced 60s -> 50s"},
+      {"agent": "Skye",     "type": "buff",   "ability": "Signature",       "change": "Cooldown reduced 60s -> 50s"},
+      {"agent": "Breach",   "type": "buff",   "ability": "Signature",       "change": "Cooldown reduced 60s -> 50s"},
+      {"agent": "KAY/O",   "type": "buff",   "ability": "Signature",       "change": "Cooldown reduced 60s -> 50s"},
+      {"agent": "Gekko",    "type": "buff",   "ability": "All buddies",     "change": "Reclaim cooldown 20s -> 15s"},
+      {"agent": "Omen",     "type": "neutral","ability": "Shrouded Step",   "change": "Updated enemy audio for clarity"}
+    ]
+  },
+  {
+    "patch": "12.09",
+    "date": "2026-05-12",
+    "title": "Neon and shotgun nerfs are here!",
+    "changes": [
+      {"agent": "Neon",   "type": "nerf", "ability": "High Gear",     "change": "Jumping with High Gear no longer provides speed bonus airborne"},
+      {"agent": "Neon",   "type": "nerf", "ability": "High Gear",     "change": "Air speed while sprinting reduced to melee speed"},
+      {"agent": "Neon",   "type": "nerf", "ability": "Ultimate",      "change": "Fuel regeneration restricted to kills only when ultimate is active"},
+      {"weapon": "Bucky", "type": "nerf", "ability": null,            "change": "Head dmg 40->34, Body 20->17, Leg 17->14 at 0-8m; spread increased"},
+      {"weapon": "Judge", "type": "nerf", "ability": null,            "change": "Min spread 2.25->2.5; movement and jump spread substantially increased"},
+      {"weapon": "Shorty","type": "nerf", "ability": null,            "change": "Fire rate 3.33->3.0 rps; movement and jump spread increased"},
+      {"weapon": "All Shotguns", "type": "nerf", "ability": null,     "change": "Reduced accuracy while moving, jumping, and on ropes"}
+    ]
+  },
+  {
+    "patch": "12.11",
+    "date": "2026-06-09",
+    "title": "A light little patch to end Act 3.",
+    "changes": [
+      {"agent": "Miks",   "type": "fix",  "ability": "M-Pulse",         "change": "Bug fix: no longer grants assists for healing allies at full health"},
+      {"agent": "Sage",   "type": "fix",  "ability": "Healing Orb",     "change": "Bug fix: usable during buy phase"},
+      {"agent": "Raze",   "type": "fix",  "ability": "Blast Pack",      "change": "Bug fix: now deals damage to destructible enemy abilities"},
+      {"agent": "Viper",  "type": "fix",  "ability": "Viper's Pit",     "change": "Bug fix: no longer gets stuck expanding in specific locations"},
+      {"agent": "Gekko",  "type": "fix",  "ability": "Thrash",          "change": "Bug fix: reclaimable globules no longer disappear after Thrash"},
+      {"agent": "Clove",  "type": "fix",  "ability": "Not Dead Yet",    "change": "Bug fix: missing sound effects restored"}
+    ]
+  }
+]
